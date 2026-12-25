@@ -214,3 +214,7 @@ Follow the prompts to create an admin user in Supabase Auth.
 ## 📄 License
 
 MIT — see `LICENSE` for details.
+
+## Project case study
+
+For additional project context, see the [OmniJudge case study](https://preritrd.vercel.app/projects/omnijudge) in Prerit R Deyagond's developer portfolio.
